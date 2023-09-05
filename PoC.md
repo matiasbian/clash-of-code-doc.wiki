@@ -14,3 +14,4 @@ Link: [PPT Poc](https://docs.google.com/presentation/d/1W9KqyzaQV3IhY8WvD9tc7er3
 - Se guarda el progreso del jugador al terminal el nivel satisfactoriamente.
 
 ## Diagrama de arquitectura 
+![[Diagrama de arquitectura]](https://github.com/matiasbian/clash-of-code-doc/blob/main/images/poc/diag-arq.png)
