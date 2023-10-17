@@ -3,7 +3,7 @@
 
 ## Caso de uso
 
-![[Caso de uso]](https://github.com/matiasbian/clash-of-code-doc/blob/main/images/cp1/diagrama_caso_de_uso.png)
+![[Caso de uso]](https://github.com/matiasbian/clash-of-code-doc/blob/main/images/cp2/diagrama-cp2.png)
 
 ## Funcionalidades nuevas
 - Comando FOR
