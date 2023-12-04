@@ -1,0 +1,1 @@
+![](https://github.com/matiasbian/clash-of-code-doc/blob/main/images/poc/diagrama_entidades.png)
